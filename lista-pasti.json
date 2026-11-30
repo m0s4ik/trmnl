@@ -2,22 +2,6 @@
   {
     "pasti": [
       {
-        "indexWeek": 0,
-        "day": "dom",
-        "pranzo": {
-          "base": "Uova",
-          "extra": "Annamaria: legumi",
-          "icon": "uova"
-        },
-        "cena": {
-          "base": "Pesce",
-          "extra": "",
-          "icon": "pesce"
-        },
-        "acquario": true,
-        "date": "2026-11-29"
-      },
-      {
         "indexWeek": 1,
         "day": "lun",
         "pranzo": {
@@ -32,9 +16,25 @@
         },
         "acquario": false,
         "date": "2026-11-30"
+      },
+      {
+        "indexWeek": 2,
+        "day": "mar",
+        "pranzo": {
+          "base": "Riso",
+          "extra": "",
+          "icon": "riso"
+        },
+        "cena": {
+          "base": "Pesce",
+          "extra": "Annamaria: formaggio",
+          "icon": "pesce"
+        },
+        "acquario": true,
+        "date": "2026-12-01"
       }
     ],
-    "lastUpdate": "29/11/2026, 23:22:30",
-    "lastUpdate_UTC": "2026-11-29T22:22:30.184Z"
+    "lastUpdate": "30/11/2026, 06:20:17",
+    "lastUpdate_UTC": "2026-11-30T05:20:17.127Z"
   }
 ]
